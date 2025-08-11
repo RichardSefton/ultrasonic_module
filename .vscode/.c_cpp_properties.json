@@ -1,0 +1,27 @@
+{
+  "configurations": [
+    {
+      "name": "Linux",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/usr/lib/avr/include",
+        "/usr/lib/avr/include/avr"
+      ],
+      "defines": [
+        "__AVR_ATtiny1627__"
+      ],
+      "browse": {
+        "path": [
+          "/usr/lib/avr/include",
+          "/usr/lib/avr/include/avr"
+        ]
+      },
+      "compilerPath": "/usr/bin/avr-g++",
+      "cStandard": "c11",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64",
+      "intelliSenseEngine": "Default"
+    }
+  ],
+  "version": 4
+}
